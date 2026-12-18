@@ -3,9 +3,7 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
-.ipynb_checkpoints/
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-evidence/*.tmp
+/sales_*.csv
+/data/
+*.parquet
+*.jsonl
