@@ -18,8 +18,8 @@ def convert_formats(raw, root, chunk_size):
     destination.mkdir(parents=True, exist_ok=True)
     jsonl = destination / (raw.stem + ".jsonl")
     parquet = destination / (raw.stem + ".parquet")
-    jsonl_temp = jsonl.with_suffix(".tmp")
-    parquet_temp = parquet.with_suffix(".tmp")
+    jsonl_temp = jsonl.with_suffix(".jsonl.tmp")
+    parquet_temp = parquet.with_suffix(".parquet.tmp")
     schema = pa.schema([
         ("order_id", pa.int64()), ("customer", pa.string()), ("city", pa.string()),
         ("amount_cents", pa.int64()), ("order_date", pa.date32()), ("status", pa.string())
