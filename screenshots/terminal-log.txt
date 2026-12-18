@@ -1,0 +1,38 @@
+Tələbə ID: M2026201182
+agent
+2026-12-18T13:30:41+04:00
+Python 3.12.16
+Package         Version
+--------------- -------
+duckdb          1.2.2
+numpy           2.5.5
+pandas          2.2.3
+pip             26.3
+psutil          6.1.1
+pyarrow         18.1.0
+python-dateutil 4.0.0
+pytz            2026.6
+tzdata          2026.6
+1160259 sales_2026201182.csv
+48M	sales_2026201182.csv
+id,category,store,amount,sold_at
+1,aptek,Sumqayıt,61.11,2026-04-09
+2,kitab,"Bakı, Nərimanov",25.94,2026-07-25
+3,kosmetika,"Bakı, Nərimanov",10.89,2026-09-28
+4,aptek,Şəki,40.45,2026-09-23
+test_decimal_comma_and_quoted_store (test_lab1.Lab1Test.test_decimal_comma_and_quoted_store) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.424s
+
+OK
+generator {'seconds': 2.2877055070002825, 'stats': {'rows': 1160258, 'repaired': 3395, 'rejected': 0, 'repaired_cents': 11229828}, 'peak_rss_bytes': 11276288}
+pandas {'seconds': 1.4229727960000673, 'stats': {}, 'peak_rss_bytes': 165916672}
+duckdb {'seconds': 0.45391732400003093, 'stats': {}, 'peak_rss_bytes': 239788032}
+trace {'tracemalloc_peak_bytes': 74005, 'peak_rss_bytes': 11399168}
+CSV {'format': 'CSV', 'bytes': 48169530, 'write_s': 1.2676669853335625, 'read_s': 0.07974673533332559, 'amount_s': 0.015972130666796147, 'write_trials': [1.2374233670002468, 1.2955928750002386, 1.269984714000202], 'read_trials': [0.17475609299981443, 0.033438460000070336, 0.03104565300009199], 'amount_trials': [0.017832730999998603, 0.014952764000099705, 0.015130897000290133]}
+JSON Lines {'format': 'JSON Lines', 'bytes': 106754945, 'write_s': 1.5980513959999978, 'read_s': 0.11264548166673194, 'amount_s': 0.07378989633328577, 'write_trials': [1.7169025640000655, 1.5118734799998492, 1.5653781440000785], 'read_trials': [0.10556325500010644, 0.12168684900007065, 0.11068634100001873], 'amount_trials': [0.06762413099977493, 0.07316822099983256, 0.08057733700024983]}
+Parquet snappy {'format': 'Parquet snappy', 'bytes': 9568791, 'write_s': 0.1632425590000821, 'read_s': 0.029416459333181894, 'amount_s': 0.004569540333553353, 'write_trials': [0.16174889200010512, 0.15226252299999032, 0.1757162620001509], 'read_trials': [0.03401291299996956, 0.02403005599990138, 0.03020640899967475], 'amount_trials': [0.005349160000150732, 0.004233380000187026, 0.004126081000322301]}
+Parquet zstd {'format': 'Parquet zstd', 'bytes': 5961074, 'write_s': 0.19027646533322695, 'read_s': 0.018263127333436085, 'amount_s': 0.005753408333475818, 'write_trials': [0.2058604280000509, 0.17597725999985414, 0.18899170799977583], 'read_trials': [0.017102661000080843, 0.01693545499983884, 0.02075126600038857], 'amount_trials': [0.006051436000234389, 0.00557429000036791, 0.005634498999825155]}
+PASS: 3 aqreqasiya eynidir; 24 qrup
+Parquet metadata: {'snappy': {'rows': 1160258, 'row_groups': 2, 'compression': 'SNAPPY'}, 'zstd': {'rows': 1160258, 'row_groups': 2, 'compression': 'ZSTD'}}
